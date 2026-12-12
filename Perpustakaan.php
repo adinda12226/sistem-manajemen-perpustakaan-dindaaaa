@@ -1,5 +1,6 @@
+// Class Perpustakaan - Mengelola 15 buku awal
 <?php
-require_once "Buku.php";
+require_once "Buku.php"; 
 
 class Perpustakaan {
     private array $daftarBuku = [];
