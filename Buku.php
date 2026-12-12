@@ -1,3 +1,4 @@
+// Class Buku - dindaaaa 
 <?php
 class Buku {
     private $kode;
